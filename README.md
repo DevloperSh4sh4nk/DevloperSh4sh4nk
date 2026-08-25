@@ -6,48 +6,42 @@
 
  
 ### About Me
-
-- 🔹 **Python Developer** with a passion for data-driven problem-solving and automation.
-- 📊 Experienced in **Data Analysis**, uncovering insights through powerful visualizations and statistical methods.
-- 🤖 Machine Learning enthusiast, constantly exploring new models, algorithms, and deployment strategies.
-- 💡 Lifelong learner, diving into **AI advancements** and the **latest Python libraries**.
+- 🔹 **Digital Marketing Manager** turned **App Developer**, blending growth strategy with hands-on building.
+- 📱 Learning **Flutter & Dart** to build cross-platform mobile apps from the ground up.
+- 📊 Run performance marketing campaigns (Google Ads, Meta Ads) — I know what makes a product convert, and now I'm building the products too.
+- 💡 Lifelong learner, always exploring new tools across dev and marketing.
 
 ---
 
 ### 🛠️ Tech Stack
-
-- **Languages**: Python, SQL
-- **Data Analysis**: Pandas, NumPy, Matplotlib, Seaborn
-- **Machine Learning**: Scikit-Learn, TensorFlow, PyTorch
-- **Other Tools**: Jupyter, Git, PowerBI
+- **App Development**: Flutter, Dart
+- **Languages**: Python, JavaScript, SQL
+- **Marketing & Growth**: Google Ads, Meta Ads, SEO, Analytics
+- **Other Tools**: Git, GitHub, VS Code, Figma
 
 ---
 
 ### 🌱 What I'm Working On
-
-- 📈 Developing predictive models to derive actionable insights
-- 🧩 Working on open-source machine learning projects
-- 💻 Exploring deep learning techniques for image and text analysis
+- 📱 Building my first cross-platform apps with Flutter
+- 📈 Managing paid ad campaigns and growth strategy for LMS products
+- 🧩 Bridging the gap between marketing insight and product development
 
 ---
 
-
 ### Let's Connect 🌐
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shashank-chaturvedi-534775311)
+[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/Devlopersh4sh4nk)
 
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shashank-chaturvedi-534775311?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) 
-- [![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/Devlopersh4sh4nk)
-- [![Twitter](https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter)](https://twitter.com/your-twitter)
+---
 
-</div>
- 
-<h2 align="center">⚒️Languages-Frameworks-Tools⚒️</h2>
-<br/>
+<h2 align="center">⚒️ Languages · Frameworks · Tools ⚒️</h2>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=react,mui,html,css,vscode,github,figma,git" />
-    <img src="https://skillicons.dev/icons?i=,python,javascript,firebase,mongodb,cpp,postgres,django,aws,docker,replit" /><br>
+    <img src="https://skillicons.dev/icons?i=flutter,dart,html,css,vscode,github,figma,git" />
+    <img src="https://skillicons.dev/icons?i=python,javascript,firebase,postgres" /><br>
 </div>
 
 <br/>
 <hr/>
-⭐️ _“Exploring data, solving problems, and building the future one line of code at a time.”_
+
+⭐️ *"Marketing tells you what people want — I'm learning to build it."*
 
