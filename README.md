@@ -1,30 +1,49 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=DeveloperSh4shank" />
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=DevloperSh4sh4nk.DevloperSh4sh4nk" />
 
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Shashank+Chaturvedi!;" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=700&height=70&duration=4000&lines=Hi+There!+👋;I'm+Shashank+Chaturvedi;Data+Analyst+%7C+Aspiring+Data+Engineer" />
 </h1>
 
- 
 ### About Me
-- 🔹 **Digital Marketing Manager** turned **App Developer**, blending growth strategy with hands-on building.
-- 📱 Learning **Flutter & Dart** to build cross-platform mobile apps from the ground up.
-- 📊 Run performance marketing campaigns (Google Ads, Meta Ads) — I know what makes a product convert, and now I'm building the products too.
-- 💡 Lifelong learner, always exploring new tools across dev and marketing.
+- 📊 **Data Analyst & aspiring Data Engineer** who turns raw data into decisions and reliable pipelines.
+- 🔹 Background in **performance marketing & growth analytics**: years of working with campaign, funnel and conversion data (Google Ads, Meta Ads, GA).
+- 🏗️ Now building skills in **data engineering**: ETL/ELT pipelines, data modeling and warehousing.
+- 💡 I care about the full journey: **collect → clean → model → analyze → visualize**.
 
 ---
 
 ### 🛠️ Tech Stack
-- **App Development**: Flutter, Dart
-- **Languages**: Python, JavaScript, SQL
-- **Marketing & Growth**: Google Ads, Meta Ads, SEO, Analytics
-- **Other Tools**: Git, GitHub, VS Code, Figma
+- **Languages**: Python, SQL
+- **Data Analysis**: Pandas, NumPy, Jupyter, Matplotlib / Seaborn
+- **Databases**: PostgreSQL, MySQL
+- **Visualization / BI**: Power BI, Tableau, Looker Studio *(edit to match what you use)*
+- **Data Engineering (learning)**: ETL/ELT, Apache Airflow, dbt, Spark, Docker
+- **Cloud (learning)**: AWS / GCP / Azure *(pick the one you're focusing on)*
+- **Tools**: Git, GitHub, VS Code, Excel / Google Sheets
 
 ---
 
 ### 🌱 What I'm Working On
-- 📱 Building my first cross-platform apps with Flutter
-- 📈 Managing paid ad campaigns and growth strategy for LMS products
-- 🧩 Bridging the gap between marketing insight and product development
+- 🔄 Building end-to-end **ETL pipelines** with Python & SQL
+- 🗄️ Learning **data warehousing** and dimensional modeling (star schema)
+- 📈 Creating **dashboards** that turn marketing and business data into insights
+- ☁️ Exploring cloud data platforms and workflow orchestration
+
+---
+
+### 📂 Featured Projects
+| Project | Description | Tech |
+|---|---|---|
+| 🔗 **[Project Name](https://github.com/Devlopersh4sh4nk/repo)** | ETL pipeline that extracts, cleans and loads data into PostgreSQL | Python, SQL, Airflow |
+| 🔗 **[Project Name](https://github.com/Devlopersh4sh4nk/repo)** | Marketing performance dashboard (spend, CAC, ROAS, conversions) | SQL, Power BI |
+| 🔗 **[Project Name](https://github.com/Devlopersh4sh4nk/repo)** | Exploratory data analysis with business recommendations | Python, Pandas, Seaborn |
+
+---
+
+### 🎯 What I Bring
+- **Business context**: I understand what metrics actually matter to growth teams.
+- **Data storytelling**: clear, actionable insights, not just charts.
+- **Engineering mindset**: reproducible, documented and automated workflows.
 
 ---
 
@@ -34,14 +53,20 @@
 
 ---
 
-<h2 align="center">⚒️ Languages · Frameworks · Tools ⚒️</h2>
+<h2 align="center">⚒️ Languages · Databases · Tools ⚒️</h2>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=flutter,dart,html,css,vscode,github,figma,git" />
-    <img src="https://skillicons.dev/icons?i=python,javascript,firebase,postgres" /><br>
+    <img src="https://skillicons.dev/icons?i=py,postgres,mysql,docker,git,github,linux,bash,vscode,aws,gcp" />
+</div>
+
+<br/>
+
+<h2 align="center">📊 GitHub Stats</h2>
+<div align="center">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Devlopersh4sh4nk&show_icons=true&theme=tokyonight&hide_border=true" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devlopersh4sh4nk&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
 
 <br/>
 <hr/>
 
-⭐️ *"Marketing tells you what people want — I'm learning to build it."*
-
+⭐️ *"Good decisions start with good data, and good data starts with good pipelines."*
