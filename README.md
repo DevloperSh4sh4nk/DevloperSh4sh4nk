@@ -60,13 +60,6 @@
 
 <br/>
 
-<h2 align="center">📊 GitHub Stats</h2>
-<div align="center">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Devlopersh4sh4nk&show_icons=true&theme=tokyonight&hide_border=true" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devlopersh4sh4nk&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<br/>
 <hr/>
 
 ⭐️ *"Good decisions start with good data, and good data starts with good pipelines."*
